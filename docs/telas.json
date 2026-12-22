@@ -1,0 +1,10 @@
+{
+  "telas": [
+    { "nome": "inicio", "rota": "/" },
+    { "nome": "campanha", "rota": "/campanhas/7" },
+    { "nome": "ritmo", "rota": "/ritmo" },
+    { "nome": "importar", "rota": "/importar?exemplo" },
+    { "nome": "registro", "rota": "/registro" },
+    { "nome": "ajustes", "rota": "/ajustes" }
+  ]
+}
